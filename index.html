@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+
+        
+        <div class="logs">
+            <label for="merv">Mērvienība 1:</label>
+            <select name="merv" id="merv">
+                <option value="m_to_col">Metri -> Collas</option>
+                <option value="kg_to_lb">Kilogrami -> Mārciņas</option>
+                <option value="km_to_mi">Kilometri -> Jūdzes</option>
+                <option value="l_to_gal">Litri -> Galoni</option>
+                <option value="c_to_f">Celsija grādi -> Fārenheita grādi</option>
+            </select>
+
+                <textarea id="InputData" rows="4" cols="40"></textarea>
+                <button onclick="convert()">Konvertēt</button>
+        </div>       
+
+        <div id="result"></div>
+
+        <script src="script.js"></script>
+
+    </body>
+
+</html>
